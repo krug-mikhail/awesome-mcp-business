@@ -151,6 +151,7 @@ Campaigns, email, advertising, SEO and product analytics.
 - [SeedTopic MCP Server](https://seedtopic.com/api-docs?lang=en#mcp) 🏢 🟢 🏠 — Official zero-dependency Python 3.10+ stdio MCP server for subreddit rule pre-checks, 3-tier deletion-risk advisories, and compliant Reddit publishing; includes an offline zero-key `--demo` mode (read-only) before optional pay-as-you-go publishing.
 - [Semrush MCP](https://developer.semrush.com/api/basics/semrush-mcp/) 🏢 ☁️ — Semrush's MCP for pulling Semrush data through AI agents, for example to find competitor domains.
 - [Sofia MCP server](https://docs.sofia-post.com/en/developers/mcp) 🏢 ☁️ — Schedule posts and review engagement across social accounts connected to Sofia.
+- [Warmr MCP server](https://warmr.pt-pro.ch/en/ai-assistant) 🏢 ☁️ — Warmr's hosted MCP server for planning, scheduling and publishing Instagram, TikTok, LinkedIn and YouTube Shorts posts from its content calendar and reading statistics (not for LinkedIn), with OAuth sign-in and a confirmation before anything is scheduled; available on every plan, including the free one (12 posts a month per network).
 
 ## HR & Recruiting
 
